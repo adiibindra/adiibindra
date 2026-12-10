@@ -28,7 +28,7 @@ An extractive legal document summarization system using a fine-tuned BERT model 
 ### 📫 Connect With Me
 
 - GitHub: [@adiibindra](https://github.com/adiibindra)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: www.linkedin.com/in/aditya-pratap-736a80419
 
 ---
 
