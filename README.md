@@ -24,7 +24,6 @@
 | | |
 |---|---|
 | 🎓 **Education** | B.Tech in Computer Science, VIT-AP University (VIT Amaravati), class of 2028 |
-| 📈 **CGPA** | 9.1 |
 | 🎯 **Looking for** | Software engineering internships |
 | 💡 **Interests** | Backend development, applied machine learning, AI agents, data structures and algorithms |
 | 📍 **Based in** | India |
