@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Addy 👋</h1>
+<h1 align="center">Hi, I'm Aditya 👋</h1>
 
 <p align="center">
   <b>Computer Science undergrad building AI-powered and full-stack software.</b><br/>
@@ -7,13 +7,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-pratap-736a80419"><img src="https://img.shields.io/badge/LinkedIn-Aditya_Pratap-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/ad1_kb/"><img src="https://img.shields.io/badge/LeetCode-ad1__kb-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <img src="https://img.shields.io/badge/Open_to-SWE_Internships-2ea44f?style=for-the-badge" alt="Open to SWE internships"/>
 </p>
 
 <!--
   Optional, add when you have them:
   <a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://leetcode.com/u/YOUR-USERNAME"><img src="https://img.shields.io/badge/LeetCode-profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 -->
 
@@ -24,6 +24,7 @@
 | | |
 |---|---|
 | 🎓 **Education** | B.Tech in Computer Science, VIT-AP University (VIT Amaravati), class of 2028 |
+| 📈 **CGPA** | 9.1 |
 | 🎯 **Looking for** | Software engineering internships |
 | 💡 **Interests** | Backend development, applied machine learning, AI agents, data structures and algorithms |
 | 📍 **Based in** | India |
@@ -99,7 +100,7 @@
 
 ## 🌱 Currently
 
-- 🧩 Solving data structures and algorithms problems in **Java** on LeetCode
+- 🧩 Solving data structures and algorithms problems in **Java** on [LeetCode](https://leetcode.com/u/ad1_kb/) (340+ solved, 100 Days Badge 2026)
 - 🏗️ Building projects that go beyond coursework: backends, APIs and AI-driven tools
 - 🧠 Going deeper into applied machine learning and agent-based systems
 
