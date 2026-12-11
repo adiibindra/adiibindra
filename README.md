@@ -99,7 +99,7 @@
 
 ## 🌱 Currently
 
-- 🧩 Solving data structures and algorithms problems in **Java** on [LeetCode](https://leetcode.com/u/ad1_kb/) (340+ solved, 100 Days Badge 2026)
+- 🧩 Solving data structures and algorithms problems in **Java** on [LeetCode](https://leetcode.com/u/ad1_kb/) (380+ solved, 100 Days Badge 2026)
 - 🏗️ Building projects that go beyond coursework: backends, APIs and AI-driven tools
 - 🧠 Going deeper into applied machine learning and agent-based systems
 
